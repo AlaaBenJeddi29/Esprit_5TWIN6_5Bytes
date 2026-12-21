@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AquaSecure banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#bfdbfe" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <circle cx="1040" cy="60" r="150" fill="#ffffff" opacity="0.08"/>
+  <circle cx="980" cy="260" r="110" fill="#ffffff" opacity="0.06"/>
+  <path d="M1030 95 C1030 95 980 170 980 205 C980 240 1002 265 1030 265 C1058 265 1080 240 1080 205 C1080 170 1030 95 1030 95 Z" fill="url(#drop)"/>
+  <g transform="translate(90,95)">
+    <text x="0" y="0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">AquaSecure</text>
+    <text x="0" y="52" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#dbeafe">Citizen water monitoring and network operations platform</text>
+    <text x="0" y="102" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" fill="#e0f2fe">Laravel 12 · MySQL 8 · Tailwind CSS 4 · Vite 7 · Chart.js · Leaflet</text>
+  </g>
+  <g transform="translate(90,235)">
+    <rect x="0" y="0" width="150" height="34" rx="17" fill="#ffffff" opacity="0.18"/>
+    <text x="75" y="22" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Public portal</text>
+    <rect x="165" y="0" width="170" height="34" rx="17" fill="#ffffff" opacity="0.18"/>
+    <text x="250" y="22" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Citizen space</text>
+    <rect x="350" y="0" width="170" height="34" rx="17" fill="#ffffff" opacity="0.18"/>
+    <text x="435" y="22" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Back office</text>
+  </g>
+</svg>
